@@ -1,0 +1,1 @@
+{"run":"51753370187","url":"","port":"","health":"","restarts":1,"up":24,"ts":1798186444,"status":"crashed","err":"aiogram.exceptions.TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Connection reset by peer]","next":"","next_ts":0}
